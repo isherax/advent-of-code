@@ -48,5 +48,6 @@ def solve_part_2(program: str) -> int:
 if __name__ == "__main__":
     input_file = "input/day_2_input.txt"
     input_program = get_program(input_file)
+    
     print("Part 1 solution:", solve_part_1(input_program))
     print("Part 2 solution:", solve_part_2(input_program))
